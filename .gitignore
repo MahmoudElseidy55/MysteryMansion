@@ -1,0 +1,16 @@
+# Unity generated folders/files — never commit these
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Bb]uild/
+[Bb]uilds/
+UserSettings/
+*.csproj
+*.unityproj
+*.sln
+*.log
+*.tmp
+*.user
+.vs/
+.vsconfig
