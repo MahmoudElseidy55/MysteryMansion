@@ -1,3 +1,5 @@
+[تحميل اللعبة على itch.io](https://mahmoudelseidy55.itch.io/midnightmanor)
+
 # Midnight Manor — لعبة تحقيق Top-Down في قصر (Unity 2022.3)
 
 لعبة تحقيق من منظور علوي داخل قصر فخم: المحقق يدخل من الباب، يمشي بـ WASD/الأسهم،
